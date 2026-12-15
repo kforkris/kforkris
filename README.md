@@ -1,14 +1,17 @@
-# 👋 Hey there, I'm Krishna Upmanyu
+# 👋 Hey there, I'm Krishna
 
-## 💼 Frontend Developer | React.js | Next.js | React Native | AWS
+## 💼 Full Stack Developer | React.js | Next.js | Node.js | AWS
 
-I'm a passionate frontend engineer with 2+ years of experience in building modern web & mobile apps. Currently exploring cross-platform magic with React js & React Native 
+I'm a passionate frontend engineer with 3+ years of experience in building modern web & mobile apps. Currently exploring cross-platform magic with React js, Next.js & React Native 
 
 ---
 ## 🛠️ Tech Stack
 
 **Frontend:**  
 React.js , Next.js , JavaScript , TypeScript , Tailwind CSS 
+
+**Backend:**  
+Node.js, Express.js, MongoDB, DBMS, Nest.js
 
 **Mobile:**  
 React Native (iOS + Android)
